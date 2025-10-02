@@ -1,0 +1,41 @@
+body{
+    color: white;
+    background-color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+div{
+    justify-content: center;
+    display: flex;
+}
+
+img{
+    width: 150px;
+    height: 150px;
+}
+
+.area{
+    background-color: rgba(61, 60, 60, 0.384);
+    border: goldenrod 2px solid;
+    width: 450px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+}
+
+.inputnome{
+    background-color: black;
+    color: white;
+}
+
+.inputemail{
+    background-color: black;
+    color: white;
+}
+
+.enviar{
+    background-color: green;
+    display: flex; 
+}
